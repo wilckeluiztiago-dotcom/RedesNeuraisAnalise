@@ -1,0 +1,10 @@
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - Logs sendo salvos em: /home/luiztiagowilcke188/Área de trabalho/RedesNeuraisAnalise/logs/sistema_credito_20260120_012502.log
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - ================================================================================
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - INICIANDO SISTEMA - AMBIENTE: DESENVOLVIMENTO
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - Data/Hora: 2026-01-20 01:25:02.578419
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - Sistema Operacional: Linux 6.14.0-37-generic
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - Python Versão: 3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:28:48) [GCC 14.3.0]
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - PyTorch Versão: 2.9.1+cu128
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - ================================================================================
+2026-01-20 01:25:02 - AnaliseCreditoSul - [WARNING] - Mixed Precision (AMP) ativado mas rodando em CPU. Isso pode ser lento ou instável.
+2026-01-20 01:25:02 - AnaliseCreditoSul - [INFO] - Todas as configurações foram validadas com sucesso.

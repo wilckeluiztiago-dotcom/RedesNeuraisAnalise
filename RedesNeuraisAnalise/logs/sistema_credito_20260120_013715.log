@@ -1,0 +1,43 @@
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - Logs sendo salvos em: /home/luiztiagowilcke188/Área de trabalho/RedesNeuraisAnalise/logs/sistema_credito_20260120_013715.log
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - ================================================================================
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - INICIANDO SISTEMA - AMBIENTE: DESENVOLVIMENTO
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - Data/Hora: 2026-01-20 01:37:15.047419
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - Sistema Operacional: Linux 6.14.0-37-generic
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - Python Versão: 3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:28:48) [GCC 14.3.0]
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - PyTorch Versão: 2.9.1+cu128
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - ================================================================================
+2026-01-20 01:37:15 - AnaliseCreditoSul - [WARNING] - Mixed Precision (AMP) ativado mas rodando em CPU. Isso pode ser lento ou instável.
+2026-01-20 01:37:15 - AnaliseCreditoSul - [INFO] - Todas as configurações foram validadas com sucesso.
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [INFO] - Carregando dados de clientes de: /home/luiztiagowilcke188/Área de trabalho/RedesNeuraisAnalise/dados/base_sul_consolidada.csv
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [INFO] - Schema do dataset 'Clientes' validado com sucesso.
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [WARNING] - Arquivo de transações não encontrado em /home/luiztiagowilcke188/Área de trabalho/RedesNeuraisAnalise/dados/transacoes_historicas_sul.parquet. O modelo LSTM não será treinado.
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [INFO] - --- Estatísticas dos Dados Reais ---
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [INFO] - Total Registros: 100000
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [INFO] - Taxa de Inadimplência no Dataset: 5.75%
+2026-01-20 01:37:16 - AnaliseCreditoSul.LeitorDados - [INFO] - Renda Média: R$ 4349.76
+2026-01-20 01:37:16 - AnaliseCreditoSul.FeatureEng - [INFO] - Ajustando features polinomiais (grau 2) para ['renda_declarada', 'idade', 'score_bureaus']
+2026-01-20 01:37:16 - AnaliseCreditoSul.FeatureEng - [INFO] - Aplicando engenharia de features geo-econômicas...
+2026-01-20 01:37:16 - AnaliseCreditoSul.FeatureEng - [INFO] - Aplicando engenharia de features comportamentais...
+2026-01-20 01:37:16 - AnaliseCreditoSul.FeatureEng - [INFO] - Gerando interações polinomiais...
+2026-01-20 01:37:16 - AnaliseCreditoSul.Normalizacao - [INFO] - Treinando PreProcessador com 100000 registros.
+2026-01-20 01:37:21 - AnaliseCreditoSul.Normalizacao - [INFO] - Total features geradas: 84
+2026-01-20 01:37:25 - AnaliseCreditoSul.Normalizacao - [INFO] - Pipeline salvo em modelos_salvos/pipeline.joblib
+2026-01-20 01:37:25 - AnaliseCreditoSul.Dataset - [INFO] - DataLoaders criados. Batches Treino: 1250, Val: 157
+2026-01-20 01:37:28 - AnaliseCreditoSul.Treino - [INFO] - Iniciando treinamento por 5 épocas. AMP=False
+2026-01-20 01:38:24 - AnaliseCreditoSul.Treino - [INFO] - Epoca 1/5 | T.Loss: 0.0027 | V.Loss: 0.0005 | Tempo: 56.7s
+2026-01-20 01:38:24 - AnaliseCreditoSul.Treino - [INFO] - Melhora detectada (inf --> 0.000485). Salvando modelo...
+2026-01-20 01:39:08 - AnaliseCreditoSul.Treino - [INFO] - Epoca 2/5 | T.Loss: 0.0009 | V.Loss: 0.0003 | Tempo: 43.9s
+2026-01-20 01:39:08 - AnaliseCreditoSul.Treino - [INFO] - Melhora detectada (0.000485 --> 0.000305). Salvando modelo...
+2026-01-20 01:40:02 - AnaliseCreditoSul.Treino - [INFO] - Epoca 3/5 | T.Loss: 0.0007 | V.Loss: 0.0004 | Tempo: 54.0s
+2026-01-20 01:40:02 - AnaliseCreditoSul.Treino - [DEBUG] - EarlyStopping counter: 1 out of 10
+2026-01-20 01:40:56 - AnaliseCreditoSul.Treino - [INFO] - Epoca 4/5 | T.Loss: 0.0005 | V.Loss: 0.0002 | Tempo: 53.8s
+2026-01-20 01:40:56 - AnaliseCreditoSul.Treino - [INFO] - Melhora detectada (0.000305 --> 0.000246). Salvando modelo...
+2026-01-20 01:41:57 - AnaliseCreditoSul.Treino - [INFO] - Epoca 5/5 | T.Loss: 0.0004 | V.Loss: 0.0003 | Tempo: 60.7s
+2026-01-20 01:41:57 - AnaliseCreditoSul.Treino - [DEBUG] - EarlyStopping counter: 1 out of 10
+2026-01-20 01:41:57 - AnaliseCreditoSul.Treino - [INFO] - Treinamento finalizado. Melhor modelo carregado de modelos_salvos/best_model.pt
+2026-01-20 01:42:00 - AnaliseCreditoSul.Visualizacao - [DEBUG] - Tema visual profissional aplicado.
+2026-01-20 01:42:01 - AnaliseCreditoSul.Visualizacao - [INFO] - Gráfico salvo: relatorios/graficos/roc_curve_modelo.png
+2026-01-20 01:42:01 - AnaliseCreditoSul.Visualizacao - [INFO] - Gráfico salvo: relatorios/graficos/ks_curve.png
+2026-01-20 01:42:02 - AnaliseCreditoSul.Visualizacao - [INFO] - Gráfico salvo: relatorios/graficos/score_distribution_kde.png
+2026-01-20 01:42:02 - AnaliseCreditoSul.Visualizacao - [INFO] - Gráfico salvo: relatorios/graficos/confusion_matrix.png
+2026-01-20 01:42:19 - AnaliseCreditoSul.Relatorios - [INFO] - Relatório PDF gerado em relatorios/Relatorio_Analise_Credito_20260120.pdf

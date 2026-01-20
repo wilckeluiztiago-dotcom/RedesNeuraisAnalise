@@ -1,0 +1,24 @@
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - Logs sendo salvos em: /home/luiztiagowilcke188/Área de trabalho/RedesNeuraisAnalise/logs/sistema_credito_20260120_012814.log
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - ================================================================================
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - INICIANDO SISTEMA - AMBIENTE: DESENVOLVIMENTO
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - Data/Hora: 2026-01-20 01:28:14.770273
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - Sistema Operacional: Linux 6.14.0-37-generic
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - Python Versão: 3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:28:48) [GCC 14.3.0]
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - PyTorch Versão: 2.9.1+cu128
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - ================================================================================
+2026-01-20 01:28:14 - AnaliseCreditoSul - [WARNING] - Mixed Precision (AMP) ativado mas rodando em CPU. Isso pode ser lento ou instável.
+2026-01-20 01:28:14 - AnaliseCreditoSul - [INFO] - Todas as configurações foram validadas com sucesso.
+2026-01-20 01:28:16 - AnaliseCreditoSul.LeitorDados - [INFO] - Carregando dados existentes do disco...
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] - --- Estatísticas dos Dados (Região Sul) ---
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] - Total Registros: 100000
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] - Taxa de Inadimplência Global: 5.75%
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] - Distribuição por Estado:
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] -   - RS: 33.5%
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] -   - SC: 33.3%
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] -   - PR: 33.2%
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] - Renda Média: R$ 4349.76
+2026-01-20 01:28:17 - AnaliseCreditoSul.LeitorDados - [INFO] - Score Médio: 680
+2026-01-20 01:28:17 - AnaliseCreditoSul.FeatureEng - [INFO] - Ajustando features polinomiais (grau 2) para ['renda_declarada', 'idade', 'score_bureaus']
+2026-01-20 01:28:17 - AnaliseCreditoSul.FeatureEng - [INFO] - Aplicando engenharia de features geo-econômicas...
+2026-01-20 01:28:17 - AnaliseCreditoSul.FeatureEng - [INFO] - Aplicando engenharia de features comportamentais...
+2026-01-20 01:28:17 - AnaliseCreditoSul.FeatureEng - [INFO] - Gerando interações polinomiais...
