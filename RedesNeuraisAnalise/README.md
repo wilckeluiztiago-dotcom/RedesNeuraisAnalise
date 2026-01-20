@@ -105,4 +105,4 @@ Os relatórios detalhados são gerados automaticamente na pasta `relatorios/`.
 ---
 
 **Luiz Tiago Wilcke**  
-*Desenvolvedor e Pesquisador Chefe*
+*Estudante de Estatística*
